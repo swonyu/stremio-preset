@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "playback": {
+    "hardware_accelerated_decoding": true,
+    "torrent_profile": "Fast",
+    "cache_gib": 10,
+    "cache_bytes": 10737418240,
+    "subtitle_language": "English",
+    "subtitle_size_percent": 100,
+    "subtitle_color": "white",
+    "subtitle_background": "transparent",
+    "subtitle_outline": "black",
+    "style_ass_subtitles": true,
+    "audio_language": "English",
+    "surround_sound": false,
+    "auto_play_next_episode": true,
+    "next_video_popup_seconds": 35,
+    "external_player": "Disabled",
+    "transcode_profile": "Disabled",
+    "streaming_server_url": "http://localhost:11470/"
+  },
+  "fast_profile_reference": {
+    "btMaxConnections": 200,
+    "btDownloadSpeedSoftLimit": 4194304,
+    "btDownloadSpeedHardLimit": 39321600,
+    "btMinPeersForStable": 10
+  }
+}
